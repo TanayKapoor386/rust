@@ -1,0 +1,1 @@
+/Users/tanay/Library/Mobile\ Documents/com~apple~CloudDocs/Documents/rust/hello_cargo/target/debug/hello_cargo: /Users/tanay/Library/Mobile\ Documents/com~apple~CloudDocs/Documents/rust/hello_cargo/src/main.rs
